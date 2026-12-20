@@ -74,6 +74,7 @@ Configuring and developing enterprise workflows, applications, service experienc
 |---|---|
 | [Conscious Flow](https://github.com/neilswrts41-spec/conscious-flow-system) | Personal development platform connecting goals, daily intentions, actions, reflections, and progress. Built with React, TypeScript, TanStack, Vite, Supabase, and PostgreSQL. This is the canonical source repository. |
 | [FuelOps AI](https://gitlab.com/neilswrts41/fuelops-ai) | Enterprise operations SaaS direction spanning fuel movement, inventory, fleet, workforce, HSE, workflows, and operational exceptions. |
+| **TaskPilot AI — Executive & Department Collaboration** | React application with an executive command centre, department workspaces, and a shared operational calendar connecting tasks, deadlines, events, people, and departments. Currently a local development project; source repository and public deployment are not yet published. |
 
 ### ServiceNow platform work
 
